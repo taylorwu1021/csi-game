@@ -200,6 +200,7 @@ button.op:disabled{color:#647c82;background:#d6e2e0}
 .order{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:2px 0 4px;position:relative}
 .order button{flex:none;display:flex;align-items:center;gap:4px;min-height:44px;padding:0 13px;border:0;border-radius:22px;background:rgba(6,31,39,.55);color:#fff;font-size:15px;font-weight:500}
 .order button .i{width:15px;height:15px;color:var(--t2)}
+.ol{flex:none;align-self:center;font-size:14px;font-weight:700;color:var(--t2);padding:0 6px 0 2px}
 .order .cur{background:var(--ye);color:var(--ink);font-weight:700}.order .cur .i{color:inherit}
 .order .done{color:var(--t2);background:rgba(6,31,39,.3)}
 .tools{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap}
@@ -246,7 +247,7 @@ button.op:disabled{color:#647c82;background:#d6e2e0}
 .pp b{font-size:17px;line-height:1.25;overflow-wrap:anywhere;min-width:0;flex:1}
 .pp small{font-size:13px;color:var(--t2);flex-basis:100%}
 .pp.on{background:var(--ye);color:var(--ink)}.pp.on .bdg{color:var(--ink)}
-.pp .ck{width:20px;height:20px}
+.pp .ck{position:absolute;right:-5px;top:-7px;width:24px;height:24px;padding:4px;border-radius:50%;background:var(--ink);color:var(--ye)}
 
 .task>p+*,.panel.act>p+.pick{margin-top:12px}
 /* 解答 */
@@ -329,6 +330,7 @@ input:focus-visible{outline:3px solid #fff;outline-offset:1px;border-color:var(-
 .rule{position:absolute;left:0;right:0;top:0;height:6px;background:var(--t9)}
 .rule::after{content:"";position:absolute;inset:0;width:calc(var(--p,1)*100%);background:repeating-linear-gradient(90deg,#fff 0 14px,#0a2a33 14px 28px);box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 #fff;transition:width .5s linear}
 .keys{display:flex;gap:6px;padding:0 8px 8px}
+.k{position:relative}.k .new{position:absolute;top:6px;right:8px;width:12px;height:12px;border-radius:50%;background:var(--ye);box-shadow:0 0 0 3px var(--t8)}
 .k{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;padding:5px 2px;border:0;border-radius:6px;background:var(--t6);color:#fff;font-size:14px;font-weight:700;line-height:1.2;box-shadow:inset 0 1px 0 rgba(255,255,255,.13);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .k .i{width:22px;height:22px}
 @media(hover:hover){.k:hover:not(:disabled):not(.go):not(.on){background:var(--t5)}.k.go:not([data-no]):hover{background:#fff}}
@@ -660,7 +662,7 @@ input:focus-visible{outline:3px solid #fff;outline-offset:1px;border-color:var(-
   .spot{display:flex;align-items:center;gap:18px;padding:12px 18px;border-radius:10px;background:rgba(255,201,31,.16);box-shadow:inset 0 0 0 3px var(--ye);flex:none}
   .spot>.fa{width:92px;height:92px}.sw0{width:150px;flex:none}.sw0 small{display:block;font-size:20px;color:var(--t2)}.sw0 b{font-size:32px;line-height:1.15;overflow-wrap:anywhere}
   .sc{display:flex;gap:10px;flex:1;justify-content:center;min-width:0}.sc .ev{--nf:22px;flex:0 1 128px}.sc .ev .pic{aspect-ratio:1.05;padding:8px}.spot.lo .sc .ev{flex-basis:98px;--nf:20px}
-  .spec .order{display:none}
+  .spec.p-play .order{display:none}.spec .ol{font-size:22px}.spec .order button{font-size:22px;min-height:56px}
   .spec .table{grid-template-columns:repeat(4,1fr);gap:10px}.spec .table.n3,.spec .table.n5,.spec .table.n6,.spec .table.n9{grid-template-columns:repeat(3,1fr)}
   .spec .tray .ev{min-height:58px;--nf:clamp(16px,calc(20cqw/var(--cols)),24px)}.spec .tray .ev .pic{min-height:30px}.spec .tray{padding-bottom:8px}.spec .tray .row+.row{margin-top:6px}
   .spec .flipc{width:760px;aspect-ratio:1.18}.spec .ff p{font-size:34px;line-height:1.45}.spec .ff h2{font-size:64px}.spec .ff .g{width:22%}
@@ -702,7 +704,7 @@ input:focus-visible{outline:3px solid #fff;outline-offset:1px;border-color:var(-
 <template id="art"><svg viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="夜裡的房間：百葉窗外站著一個人影，手電筒照著地上的腳印和編號證物牌"><defs><clipPath id="beam"><path d="M806 846L-60 548V1060H690Z"/></clipPath><clipPath id="glass"><circle cx="196" cy="842" r="104"/></clipPath><clipPath id="pane"><path d="M540 96H920V486H540Z"/></clipPath><linearGradient id="bg" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#f4fbf6"/><stop offset=".55" stop-color="#cfe7e1"/><stop offset="1" stop-color="#a9cdc7"/></linearGradient><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c3a45"/><stop offset="1" stop-color="#15535f"/></linearGradient></defs><rect width="1000" height="630" fill="url(#wg)"/><path d="M60 0V600" stroke="#0f404c" stroke-width="3" opacity=".5"/><path d="M470 0V600" stroke="#0f404c" stroke-width="3" opacity=".5"/><path d="M960 0V600" stroke="#0f404c" stroke-width="3" opacity=".5"/><rect x="520" y="76" width="420" height="430" fill="#072730"/><g clip-path="url(#pane)"><rect x="540" y="96" width="380" height="390" fill="#8cc9c3"/><circle cx="842" cy="176" r="44" fill="#eef8f1"/><path d="M540 486V330H604V300H622V330H664V486ZM760 486V286H812V250H846V286H884V350H930V486Z" fill="#549b99"/><path d="M572 300h30v-34q-15-14-30 0zM776 250h30v-30q-15-12-30 0z" fill="#549b99"/><g fill="#cdebe3"><rect x="560" y="356" width="12" height="16"/><rect x="560" y="392" width="12" height="16"/><rect x="588" y="392" width="12" height="16"/><rect x="786" y="316" width="12" height="16"/><rect x="786" y="352" width="12" height="16"/><rect x="820" y="316" width="12" height="16"/><rect x="850" y="390" width="12" height="16"/><rect x="820" y="424" width="12" height="16"/><rect x="894" y="380" width="12" height="16"/></g><path d="M562 486Q568 412 656 384Q644 330 654 268Q672 202 724 198Q776 202 794 268Q804 330 792 384Q880 412 886 486Z" fill="#072730"/><path d="M676 304Q678 240 724 236Q770 240 772 304Q768 352 724 360Q680 352 676 304Z" fill="#12505c"/><path d="M694 290q9-8 18 0q-9 7-18 0zM736 290q9-8 18 0q-9 7-18 0z" fill="#f4fbf6"/></g><rect x="536" y="104" width="388" height="13" fill="#17606c"/><rect x="536" y="132" width="388" height="13" fill="#17606c"/><rect x="536" y="160" width="388" height="13" fill="#17606c"/><rect x="536" y="188" width="388" height="13" fill="#17606c"/><rect x="536" y="216" width="388" height="13" fill="#17606c"/><rect x="536" y="244" width="388" height="13" fill="#17606c"/><path d="M536 272H650Q724 257 798 272H924V285H798Q724 270 650 285H536Z" fill="#17606c"/><path d="M536 300H650Q724 316 798 300H924V313H798Q724 329 650 313H536Z" fill="#17606c"/><rect x="536" y="328" width="388" height="13" fill="#17606c"/><rect x="536" y="356" width="388" height="13" fill="#17606c"/><rect x="536" y="384" width="388" height="13" fill="#17606c"/><rect x="536" y="412" width="388" height="13" fill="#17606c"/><rect x="536" y="440" width="388" height="13" fill="#17606c"/><rect x="536" y="468" width="388" height="13" fill="#17606c"/><path d="M600 96V470M860 96V470" stroke="#0c3a45" stroke-width="4"/><rect x="530" y="84" width="400" height="20" fill="#1d6b77"/><rect x="532" y="468" width="396" height="14" fill="#1d6b77"/><path d="M898 104V560" stroke="#1d6b77" stroke-width="4"/><path d="M892 556h12l4 26h-20z" fill="#1d6b77"/><rect x="500" y="500" width="460" height="22" fill="#0a313b"/><rect y="604" width="1000" height="26" fill="#0a313b"/><rect y="630" width="1000" height="370" fill="#0b3641"/><path d="M0 630H1000M0 656H1000M0 690.32H1000M0 735.6224000000001H1000M0 795.4215680000001H1000M0 874.3564697600001H1000M0 978.5505400832001H1000M-182 630L-600 1000M-89 630L-450 1000M4 630L-300 1000M97 630L-150 1000M190 630L0 1000M283 630L150 1000M376 630L300 1000M469 630L450 1000M562 630L600 1000M655 630L750 1000M748 630L900 1000M841 630L1050 1000M934 630L1200 1000M1027 630L1350 1000M1120 630L1500 1000M1213 630L1650 1000" stroke="#0a2f39" stroke-width="4" fill="none"/><path d="M560 647L902 647L908 660L560 660ZM560 673L915 673L922 686L560 686ZM560 699L928 699L935 712L560 712ZM560 725L942 725L948 738L560 738ZM560 751L955 751L962 764L560 764ZM560 777L968 777L975 790L560 790Z" fill="#3f8f91" opacity=".55"/><path d="M690 644h70q30 40 34 60 44 14 60 96H640q0-70 36-90 0-30 14-66z" fill="#0b3641"/><g transform="translate(0 26)"><path d="M0 420H372V446H0Z" fill="#1d6b77"/><path d="M0 446H352V652H0Z" fill="#0a313b"/><path d="M318 652h22v30h-22zM20 652h22v30h-22z" fill="#072730"/><path d="M24 470H168V536H24ZM24 556H168V630H24ZM188 556H332V630H188Z" fill="#0f404c"/><path d="M176 464H350V548H176Z" fill="#072730"/><path d="M168 486H372V566H168Z" fill="#17606c"/><path d="M196 486l20-30 54 6 10 24zM262 486l26-40 44 20-10 20z" fill="#cfe7e1"/><path d="M212 472l40 4" stroke="#6da8a5" stroke-width="4"/><circle cx="96" cy="503" r="7" fill="#6da8a5"/><circle cx="96" cy="593" r="7" fill="#6da8a5"/><circle cx="260" cy="593" r="7" fill="#6da8a5"/><circle cx="270" cy="526" r="7" fill="#6da8a5"/></g><path transform="translate(706 668) scale(0.34 0.24) rotate(238) scale(-1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#0f4450"/><path transform="translate(640 676) scale(0.38 0.27) rotate(238) scale(1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#0f4450"/><path transform="translate(586 712) scale(0.46 0.33) rotate(242) scale(-1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#0f4450"/><path transform="translate(508 716) scale(0.52 0.37) rotate(240) scale(1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#0f4450"/><path transform="translate(446 764) scale(0.62 0.45) rotate(246) scale(-1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#0f4450"/><path transform="translate(346 762) scale(0.72 0.52) rotate(242) scale(1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#0f4450"/><path transform="translate(300 800) scale(0.84 0.60) rotate(244) scale(-1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#0f4450"/><path transform="translate(196 900) scale(1.00 0.72) rotate(246) scale(1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#0f4450"/><g clip-path="url(#beam)"><rect width="1000" height="1000" fill="url(#bg)"/><path d="M0 630H1000M0 656H1000M0 690.32H1000M0 735.6224000000001H1000M0 795.4215680000001H1000M0 874.3564697600001H1000M0 978.5505400832001H1000M-182 630L-600 1000M-89 630L-450 1000M4 630L-300 1000M97 630L-150 1000M190 630L0 1000M283 630L150 1000M376 630L300 1000M469 630L450 1000M562 630L600 1000M655 630L750 1000M748 630L900 1000M841 630L1050 1000M934 630L1200 1000M1027 630L1350 1000M1120 630L1500 1000M1213 630L1650 1000" stroke="#a3c8c2" stroke-width="4" fill="none"/><path d="M0 0H1000V630H0Z" fill="#8fbdb8"/><path d="M0 472H352V678H0Z" fill="#6fa5a1"/><path d="M24 582H168V656H24ZM188 582H332V656H188Z" fill="#83b5b0"/><path d="M318 678h22v30h-22zM20 678h22v30h-22z" fill="#3f7f80"/><path transform="translate(706 668) scale(0.34 0.24) rotate(238) scale(-1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#2b6f77"/><path transform="translate(640 676) scale(0.38 0.27) rotate(238) scale(1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#2b6f77"/><path transform="translate(586 712) scale(0.46 0.33) rotate(242) scale(-1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#2b6f77"/><path transform="translate(508 716) scale(0.52 0.37) rotate(240) scale(1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#2b6f77"/><path transform="translate(446 764) scale(0.62 0.45) rotate(246) scale(-1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#2b6f77"/><path transform="translate(346 762) scale(0.72 0.52) rotate(242) scale(1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#2b6f77"/><path transform="translate(300 800) scale(0.84 0.60) rotate(244) scale(-1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#2b6f77"/><path transform="translate(196 900) scale(1.00 0.72) rotate(246) scale(1 1)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#2b6f77"/></g><g transform="translate(420 728) scale(0.6)"><path d="M-44 4L-168-30 -118-52 0-20Z" fill="#0a2a33" opacity=".32"/><path d="M22-104L62-8 44 6 4-98Z" fill="#d99a00"/><path d="M-26-104H22L46 6H-50Z" fill="#ffc91f"/><path d="M-26-104H22L24-94H-28Z" fill="#ffe27a"/><text x="-2" y="-18" font-family="'Noto Sans TC','Arial Black',Arial,sans-serif" font-weight="900" font-size="74" text-anchor="middle" fill="#0a2a33">1</text></g><g transform="translate(462 838) rotate(-9)"><path d="M-54-26H54V30H-54Z" fill="#1b5fae"/><path d="M-54-26L0 10 54-26" fill="none" stroke="#bcd8f2" stroke-width="5"/><path d="M-54 30H54V37H-54Z" fill="#0f3f78"/></g><g transform="translate(566 838) scale(0.84)"><path d="M-44 4L-168-30 -118-52 0-20Z" fill="#0a2a33" opacity=".32"/><path d="M22-104L62-8 44 6 4-98Z" fill="#d99a00"/><path d="M-26-104H22L46 6H-50Z" fill="#ffc91f"/><path d="M-26-104H22L24-94H-28Z" fill="#ffe27a"/><text x="-2" y="-18" font-family="'Noto Sans TC','Arial Black',Arial,sans-serif" font-weight="900" font-size="74" text-anchor="middle" fill="#0a2a33">2</text></g><g transform="translate(588 966) scale(1.06)"><path d="M-44 4L-168-30 -118-52 0-20Z" fill="#0a2a33" opacity=".32"/><path d="M22-104L62-8 44 6 4-98Z" fill="#d99a00"/><path d="M-26-104H22L46 6H-50Z" fill="#ffc91f"/><path d="M-26-104H22L24-94H-28Z" fill="#ffe27a"/><text x="-2" y="-18" font-family="'Noto Sans TC','Arial Black',Arial,sans-serif" font-weight="900" font-size="74" text-anchor="middle" fill="#0a2a33">3</text></g><g transform="translate(400 940) rotate(-6)"><path d="M-150 16Q-90 34 6 26H120V36H0Q-100 40-150 16Z" fill="#0a2a33" opacity=".28"/><path d="M-150 6Q-96-24 6-20V14Q-90 22-150 6Z" fill="#fff"/><path d="M-150 6Q-90 22 6 14V1Q-80 8-150 6Z" fill="#6d9c9c"/><path d="M6-22H22V16H6Z" fill="#0a2a33"/><path d="M22-20H112Q124-18 124-2T112 16H22Z" fill="#c5303b"/><path d="M22 6H122Q120 16 112 16H22Z" fill="#8f1f2b"/><circle cx="48" cy="-3" r="5" fill="#f7fbfa"/><circle cx="92" cy="-3" r="5" fill="#f7fbfa"/></g><g transform="translate(806 850) rotate(20)"><ellipse cx="90" cy="52" rx="190" ry="16" fill="#061f27" opacity=".6"/><path d="M0-50L52-32V32L0 50Z" fill="#2c818c"/><path d="M0-50L52-32V-12L0-18Z" fill="#6da8a5"/><path d="M52-34H70V34H52Z" fill="#061f27"/><path d="M70-28H262Q272-28 272-18V18Q272 28 262 28H70Z" fill="#17606c"/><path d="M70-28H262Q272-28 272-18V-10H70Z" fill="#2c818c"/><path d="M96-6h26v14H96z" fill="#c5303b"/><path d="M150-28V28M168-28V28M186-28V28M204-28V28" stroke="#0a313b" stroke-width="6"/><ellipse rx="12" ry="50" fill="#fff"/><ellipse rx="6" ry="34" fill="#fff8d8"/></g><g><path d="M118 924L20 1040" stroke="#072730" stroke-width="44" stroke-linecap="round"/><path d="M112 930L20 1040" stroke="#c5303b" stroke-width="26" stroke-linecap="round" opacity="0"/><path d="M104 922L10 1034" stroke="#1d6b77" stroke-width="12" stroke-linecap="round"/><circle cx="196" cy="842" r="108" fill="#eef8f3"/><g clip-path="url(#glass)"><path transform="translate(196 850) rotate(214) scale(-1.62 1.62)" d="M0-58C22-58 30-38 27-14C25 2 20 8 20 20H-17C-18 6-26 0-28-16C-31-40-20-58 0-58ZM-17 30H20C22 52 16 66 2 66C-14 66-19 50-17 30Z" fill="#17606c"/><g transform="translate(196 850) rotate(214) scale(-1.62 1.62)" stroke="#eef8f3" stroke-width="5"><path d="M-40-40L40-34M-40-26L40-20M-40-12L40-6M-40 2L40 8M-30 40L30 44M-30 52L30 56"/></g><path d="M96 842A100 100 0 0 1 196 742V758A84 84 0 0 0 112 842Z" fill="#fff" opacity=".7"/></g><circle cx="196" cy="842" r="112" fill="none" stroke="#072730" stroke-width="24"/><circle cx="196" cy="842" r="112" fill="none" stroke="#2c818c" stroke-width="9"/></g></svg></template>
 <template id="logo2"><svg class="logo" viewBox="-6 -4 224 222" fill="none" stroke="currentColor" stroke-width="10.5" stroke-linejoin="miter" stroke-linecap="butt" role="img" aria-label="犯罪現場"><g transform="translate(0 0)"><path d="M39 5L9 33"/><path d="M13 13Q36 34 34 66Q33 92 26 94H14"/><path d="M33 46L5 76"/><path d="M53 14H89V52H75"/><path d="M53 9V86H95V66"/></g><g transform="translate(112 0)"><path d="M8 9H92V33H8Z"/><path d="M36 9V33"/><path d="M64 9V33"/><path d="M39 40V74Q38 88 22 97"/><path d="M61 40V98"/><path d="M10 49H39"/><path d="M12 65H39"/><path d="M5 84L37 79"/><path d="M61 49H90"/><path d="M61 65H88"/><path d="M61 82H95"/></g><g transform="translate(0 112)"><path d="M5 13H41"/><path d="M8 45H38"/><path d="M3 84L42 77"/><path d="M23 13V81"/><path d="M50 9H91V60H50Z"/><path d="M50 26H91"/><path d="M50 43H91"/><path d="M60 60Q59 84 41 95"/><path d="M76 60V90H96V75"/></g><g transform="translate(112 112)"><path d="M4 34H38"/><path d="M22 7V80"/><path d="M2 86L40 72"/><path d="M51 7H88V35H51Z"/><path d="M51 21H88"/><path d="M41 49H97"/><path d="M57 49L43 70"/><path d="M52 63H92Q92 86 87 94H75"/><path d="M66 63Q62 80 45 92"/><path d="M80 63Q76 84 58 97"/></g></svg></template>
 <template id="logo4"><svg class="logo" viewBox="-6 -4 448 110" fill="none" stroke="currentColor" stroke-width="10.5" stroke-linejoin="miter" stroke-linecap="butt" role="img" aria-label="犯罪現場"><g transform="translate(0 0)"><path d="M39 5L9 33"/><path d="M13 13Q36 34 34 66Q33 92 26 94H14"/><path d="M33 46L5 76"/><path d="M53 14H89V52H75"/><path d="M53 9V86H95V66"/></g><g transform="translate(112 0)"><path d="M8 9H92V33H8Z"/><path d="M36 9V33"/><path d="M64 9V33"/><path d="M39 40V74Q38 88 22 97"/><path d="M61 40V98"/><path d="M10 49H39"/><path d="M12 65H39"/><path d="M5 84L37 79"/><path d="M61 49H90"/><path d="M61 65H88"/><path d="M61 82H95"/></g><g transform="translate(224 0)"><path d="M5 13H41"/><path d="M8 45H38"/><path d="M3 84L42 77"/><path d="M23 13V81"/><path d="M50 9H91V60H50Z"/><path d="M50 26H91"/><path d="M50 43H91"/><path d="M60 60Q59 84 41 95"/><path d="M76 60V90H96V75"/></g><g transform="translate(336 0)"><path d="M4 34H38"/><path d="M22 7V80"/><path d="M2 86L40 72"/><path d="M51 7H88V35H51Z"/><path d="M51 21H88"/><path d="M41 49H97"/><path d="M57 49L43 70"/><path d="M52 63H92Q92 86 87 94H75"/><path d="M66 63Q62 80 45 92"/><path d="M80 63Q76 84 58 97"/></g></svg></template>
-<script>const PREVIEW=false,VERSION='ddc907e0';
+<script>const PREVIEW=false,VERSION='e8120c85';
 //---------------------------------------------------------------------
 //
 // QR Code Generator for JavaScript
@@ -4503,12 +4505,12 @@ murderer:{n:'兇手',side:'bad',d:'夜裡從自己面前選 1 張兇器和 1 張
 inv:{n:'調查員',side:'good',d:'找出三樣：誰是兇手、他的紅色兇器、他的藍色線索。看專家的提示，和大家討論。',tip:'先用標記刪掉不可能的牌，警徽只有 1 枚，最有把握時再用。',i:'police-officer-head'},
 accomplice:{n:'幫兇',side:'bad',d:'知道兇手是誰，也知道關鍵證據，夜裡可以和兇手密談。',tip:'把討論帶到別人面前的牌，但不要每次都替兇手說話。',i:'cloak-dagger'},
 witness:{n:'目擊者',side:'good',d:'會看到兩個可疑的人。有幫兇時，兩人就是兇手和幫兇，只是分不出誰是誰；沒有幫兇時，其中一人是無辜的。',tip:'破案後兇手會找你滅口，暗示方向就好，別說得太肯定。',i:'spyglass'},
-lab:{n:'化驗師',side:'good',d:'第 2 輪起，每局一次：選任意 1 張牌化驗，私下得知它是不是關鍵證據。',tip:'等大家的懷疑集中到一兩張牌時再化驗，最划算。',i:'microscope'},
+lab:{n:'化驗師',side:'good',d:'第 2 輪開始時發動：選任意 1 張牌化驗，私下得知它是不是關鍵證據。',tip:'第 1 輪大家最懷疑哪張牌，就拿那張來化驗。',i:'microscope'},
 guard:{n:'秘密保鑣',side:'good',d:'知道目擊者是誰。一定要和目擊者一起使用。',tip:'偶爾裝得像目擊者，讓兇手滅口時找錯人。',i:'shield'},
-insider:{n:'涉案人',side:'bad',d:'第 2 輪起，每局一次：拔掉一個人的 1 枚警徽，全場都會知道誰失去警徽。和兇手互相不知道身分。',tip:'盯住推理最準的人，在他快要破案之前下手。',i:'robber-mask'},
-profiler:{n:'側寫師',side:'good',d:'第 2 輪起，每局一次：選兩位玩家（不含鑑證專家），私下得知「至少一人是兇手陣營」或「兩人都不是」。',tip:'選一個最可疑的，再配一個最不像的，結果比較好判斷。',i:'brain'},
+insider:{n:'涉案人',side:'bad',d:'第 2 輪開始時發動：拔掉一個人的 1 枚警徽，全場都會知道誰失去警徽。和兇手互相不知道身分。',tip:'第 1 輪仔細聽，誰推理得最準就拔誰的。',i:'robber-mask'},
+profiler:{n:'側寫師',side:'good',d:'第 2 輪開始時發動：選兩位玩家（不含鑑證專家），私下得知「至少一人是兇手陣營」或「兩人都不是」。',tip:'選一個最可疑的，再配一個最不像的，結果比較好判斷。',i:'brain'},
 prosecutor:{n:'檢察官',side:'good',d:'正式破案失敗時，私下得知兇手、兇器、線索三樣裡說對了幾樣。',tip:'有七八成把握就可以試，就算沒中，說對幾樣也是重要情報。',i:'gavel'},
-eraser:{n:'滅證者',side:'bad',d:'第 2 輪起，每局一次：讓下一輪沒有新圖板，全場會聽到鑑識室失火的公告。最後一輪不能用。和兇手互相不知道身分。',tip:'趁提示還很模糊時出手，讓大家少一個方向。',i:'burning-book'},
+eraser:{n:'滅證者',side:'bad',d:'第 2 輪開始時發動：讓第 3 輪沒有新圖板，全場會聽到鑑識室失火的公告。如果第 2 輪就是最後一輪，就沒有作用。和兇手互相不知道身分。',tip:'第 3 輪沒有新提示，趁機把大家帶往錯的方向。',i:'burning-book'},
 confessor:{n:'自首狂',side:'neutral',d:'中立角色。被 2 個不同的人正式指控而且都沒破案，就達成自己的勝利，不影響其他人的勝負。',tip:'表現得有點可疑就好，太明顯反而沒有人會指控你。',i:'handcuffed'},
 };
 const OPT_ROLES=['accomplice','witness','lab','guard','insider','profiler','prosecutor','eraser','confessor'];
@@ -4533,7 +4535,7 @@ const any=(S,a)=>a[rnd(S,a.length)];
 const mix=(S,a)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(S,i+1);[a[i],a[j]]=[a[j],a[i]];}return a;};
 
 /* ── 設定 ── */
-const DEF={roles:[],events:'off',packs:[],more:false,hand:4,rounds:3,timer:-1,kill:'draw'};
+const DEF={roles:[],events:'off',packs:[],more:false,hand:4,rounds:3,timer:-1,kill:'draw',turn:'fixed'};
 /* 發言時間 -1＝看人數：人越多每個人講越短，一輪才不會拖太久 */
 const auto=n=>n<7?90:n<10?60:45;
 const fill=cfg=>{const c={};for(const k in DEF)c[k]=copy(has(cfg,k)&&cfg[k]!==undefined?cfg[k]:DEF[k]);return c;};
@@ -4556,6 +4558,7 @@ const check=(cfg,n)=>{
   if(!int(c.rounds,3,4))return'輪數要是 3 或 4 輪';
   if(![-1,0,45,60,90,120].includes(c.timer))return'請重新選擇發言時間';
   if(!['draw','win'].includes(c.kill))return'請重新選擇滅口規則';
+  if(!['fixed','rotate'].includes(c.turn))return'請重新選擇發言順序';
   if(Math.min(pool('w',W,c.packs).length,pool('c',C,c.packs).length)<c.hand*(n-1))return'卡片不夠發，請減少每人的牌數';
   return null;
 };
@@ -4566,8 +4569,8 @@ const create=(cfg,names,seed)=>{
   const n=Array.isArray(names)?names.length:0,bad=check(cfg,n);if(bad)throw new Error(bad);
   const c=fill(cfg);if(c.timer<0)c.timer=auto(n);
   const S={ver:1,rng:seed>>>0,phase:'night',cfg:c,seats:[],fs:0,key:null,sus:null,seen:[],plan:{},chat:[],order:[],sp:null,point:null,
-    round:0,max:c.rounds,black:false,jam:false,evil:false,rep:{cause:null,loc:null,sc:[]},open:[],deck:[],pend:null,
-    used:{lab:false,insider:false,profiler:false,eraser:false},notes:{},ev:[],evn:0,win:null};
+    round:0,max:c.rounds,black:false,jam:false,evil:false,rep:{cause:null,loc:null,sc:[]},open:[],deck:[],pend:null,duty:null,
+    notes:{},ev:[],evn:0,win:null};
   const roles=mix(S,['fs','murderer',...c.roles,...Array(n-2-c.roles.length).fill('inv')]);
   const w=mix(S,pool('w',W,c.packs)),cl=mix(S,pool('c',C,c.packs));
   S.seats=roles.map((role,i)=>{const h=role==='fs'?0:c.hand;
@@ -4605,13 +4608,15 @@ const back=(S,ts)=>S.deck.push(...ts.map(t=>({k:'s',t})));
 
 /* ── 流程 ── */
 const over=(S,side,why)=>{
-  S.phase='end';S.pend=S.sp=S.point=null;
+  S.phase='end';S.pend=S.duty=S.sp=S.point=null;
   const all=S.seats.map((_,i)=>i),conf=who(S,'confessor');
   S.win={side,why,winners:side==='draw'?[]:all.filter(i=>sideOf(S,i)===side),extra:conf>=0&&S.seats[conf].hits.length>1?[conf]:[]};
   log(S,'end',{side,why});
 };
 const broke=S=>{if(!players(S).some(i=>sideOf(S,i)==='good'&&S.seats[i].badge>0))over(S,'bad','badges');};
-const newRound=(S,now)=>{if(++S.round>1)S.order.push(S.order.shift());S.sp={i:0,at:now};S.point=null;log(S,'round',{round:S.round});};
+// 發言順序：fixed 整局不變；rotate 每輪換下一位先說（先後關係一樣，只是起點往後移）
+const newRound=(S,now)=>{if(++S.round>1&&S.cfg.turn==='rotate')S.order.push(S.order.shift());S.sp={i:0,at:now};S.point=null;log(S,'round',{round:S.round});cast(S);};
+const waiting=S=>S.duty?players(S).filter(i=>!S.duty.done.includes(i)):[];
 // step：'draw' 抽下一張、'go' 進新一輪、'wait' 等人處理 S.pend。每次抽牌牌庫都會變少，一定會停
 const flow=(S,step,now)=>{
   if(step!=='wait')S.pend=null;
@@ -4621,7 +4626,7 @@ const flow=(S,step,now)=>{
     else if(x.k==='s'){S.pend={k:S.rep.sc.length?'tile':'add',tile:x.t};step='wait';}
     else{log(S,'flip',{id:x.id});step=EV[x.id].open(S);}
   }
-  if(step==='go')newRound(S,now);
+  if(step==='go'){if(waiting(S).length)S.pend={k:'duty'};else newRound(S,now);}     // 還有人沒選技能：先等
 };
 const ask=(S,id,x)=>{S.pend={k:'ev',id,...x};return'wait';};
 const none=(S,id,step)=>{log(S,'void',{id});return step;};
@@ -4698,22 +4703,25 @@ const EV={
   12:{open(S){S.max++;log(S,'more');return'draw';}},                    // 延長偵查
 };
 
-/* ── 每局一次的技能 ── */
+/* ── 技能：第 1 輪結束、專家換圖板的同時，專家以外每個人都要選一次（沒技能的人選的只是掩護，才看不出誰有技能）。
+   全部選好、專家也好了，才進第 2 輪，並在那一刻一起發動。ok 檢查並整理選擇、run 發動、auto 房主代選 ── */
+const live=S=>players(S).flatMap(i=>[...left(S.seats[i],'w'),...left(S.seats[i],'c')]);
 const SKILL={
-  lab(S,s,a){
-    const x=players(S).map(i=>S.seats[i]).find(y=>y.w.includes(a.card)||y.c.includes(a.card));need(x,'請選 1 張要化驗的牌');
-    need(!x.outW.includes(a.card)&&!x.outC.includes(a.card),'這張已經被排除了，換一張化驗');
-    note(S,s,{k:'lab',card:a.card,hit:a.card===S.key.w||a.card===S.key.c});},
-  insider(S,s,a){
-    need(players(S).includes(a.seat),'請選一位玩家');need(a.seat!==s,'不能拔自己的警徽，請選別人');need(S.seats[a.seat].badge>0,'他已經沒有警徽了，請換一位');
-    S.seats[a.seat].badge--;log(S,'lost',{s:a.seat});broke(S);},
-  profiler(S,s,a){
-    need(Array.isArray(a.seats)&&a.seats.length===2&&a.seats[0]!==a.seats[1]&&a.seats.every(i=>i!==s&&players(S).includes(i)),'請選 2 位別的玩家（專家除外）');
-    note(S,s,{k:'prof',seats:a.seats,hit:a.seats.some(i=>sideOf(S,i)==='bad')});},
-  eraser(S){need(S.round<S.max,'已經是最後一輪，用了也沒有效果');need(!S.pend,'等專家處理完這張牌再用');S.jam=true;log(S,'fire');},
+  lab:{ok(S,s,a){need(live(S).includes(a.card),players(S).some(i=>S.seats[i].w.includes(a.card)||S.seats[i].c.includes(a.card))?'這張已經被排除了，換一張化驗':'請選 1 張要化驗的牌');return{card:a.card};},
+    run(S,s,p){note(S,s,{k:'lab',card:p.card,hit:p.card===S.key.w||p.card===S.key.c});},
+    auto:S=>({card:any(S,live(S))})},
+  profiler:{ok(S,s,a){need(Array.isArray(a.seats)&&a.seats.length===2&&a.seats[0]!==a.seats[1]&&a.seats.every(i=>i!==s&&players(S).includes(i)),'請選 2 位別的玩家（專家除外）');return{seats:a.seats};},
+    run(S,s,p){note(S,s,{k:'prof',seats:p.seats,hit:p.seats.some(i=>sideOf(S,i)==='bad')});},
+    auto:(S,s)=>({seats:mix(S,players(S).filter(i=>i!==s)).slice(0,2)})},
+  insider:{ok(S,s,a){need(players(S).includes(a.seat),'請選一位玩家');need(a.seat!==s,'不能拔自己的警徽，請選別人');need(S.seats[a.seat].badge>0,'他已經沒有警徽了，請換一位');return{seat:a.seat};},
+    run(S,s,p){const x=S.seats[p.seat];if(x.badge<1)return note(S,s,{k:'dud'});x.badge--;log(S,'lost',{s:p.seat});broke(S);},   // 選好之後他先破案失敗了
+    auto:(S,s)=>({seat:any(S,players(S).filter(i=>i!==s&&S.seats[i].badge>0))})},
+  eraser:{ok:()=>({}),
+    run(S,s){if(S.round>=S.max)return note(S,s,{k:'dud'});S.jam=true;log(S,'fire');},                                          // 倒數計時讓第 2 輪變成最後一輪
+    auto:()=>({})},
 };
-const skillOk=(S,s)=>{const r=S.seats[s].role;
-  return S.phase==='play'&&S.round>1&&has(SKILL,r)&&!S.used[r]&&(r!=='eraser'||S.round<S.max&&!S.pend);};
+const cast=S=>{const d=S.duty;if(!d)return;S.duty=null;for(const r in SKILL){const s=who(S,r);if(s>=0&&S.phase==='play')SKILL[r].run(S,s,d.pick[s]);}};
+const skillOk=(S,s)=>S.phase==='play'&&waiting(S).includes(s);
 
 /* ── 玩家動作：驗證不過就丟 Bad；S 是副本，丟了也不影響原本的狀態 ── */
 const team=(S,s)=>need(s>=0&&(s===who(S,'murderer')||s===who(S,'accomplice')),'只有兇手和幫兇可以做這件事');
@@ -4741,10 +4749,11 @@ const ACT={
   next(S,s,a,now){                                                     // r 可省略：帶畫面上的輪數就能防連點
     phase(S,'play');onlyFs(S,s);need(a.r===undefined||int(a.r,0,99),'輪數不對，請重新整理頁面');if(a.r!==undefined&&a.r!==S.round)return;
     need(!S.pend,'請先處理完目前這張牌');need(S.round<S.max,'已經是最後一輪，請按「公布真相」');
+    if(S.round===1&&S.cfg.roles.some(r=>has(SKILL,r)))S.duty={done:[],pick:{}};
     if(!S.jam)return flow(S,'draw',now);
     S.jam=false;log(S,'jam');flow(S,'go',now);},
   tile(S,s,a,now){
-    phase(S,'play');onlyFs(S,s);const p=S.pend;need(p&&p.k!=='ev','現在沒有要換的圖板');
+    phase(S,'play');onlyFs(S,s);const p=S.pend;need(p&&(p.k==='tile'||p.k==='add'),'現在沒有要換的圖板');
     if(p.k==='tile')oldTile(S,a.rm);mark(p.tile,a.o);
     if(p.k==='tile'){put(S,a.rm,p.tile,a.o);log(S,'tile',{rm:a.rm,t:p.tile,o:a.o});}
     else{put(S,null,p.tile,a.o);log(S,'add',{t:p.tile,o:a.o});}
@@ -4773,13 +4782,14 @@ const ACT={
     const x={s,to:a.seat,w:a.w,c:a.c};
     need(!S.ev.some(e=>e.k==='accuse'&&e.s===s&&e.to===x.to&&e.w===x.w&&e.c===x.c),'這個組合你已經指控過了，請換一組');
     const hits=[t.role==='murderer',a.w===S.key.w,a.c===S.key.c].filter(Boolean).length,ok=hits===3;log(S,'accuse',{...x,ok});
-    if(ok){if(who(S,'witness')<0)return over(S,'good','solved');S.phase='kill';S.pend=S.sp=S.point=null;return;}
+    if(ok){if(who(S,'witness')<0)return over(S,'good','solved');S.phase='kill';S.pend=S.duty=S.sp=S.point=null;return;}
     me.badge--;if(me.role==='prosecutor')note(S,s,{k:'pros',n:hits});
     if(!t.hits.includes(s)){t.hits.push(s);if(t.role==='confessor')note(S,a.seat,{k:'conf',n:t.hits.length});}
     broke(S);},
-  skill(S,s,a){
-    phase(S,'play');const r=S.seats[s].role;need(has(SKILL,r),'你的角色沒有要按的技能');need(!S.used[r],'技能已經用過了');
-    need(S.round>1,'第 2 輪起才能用技能');SKILL[r](S,s,a);S.used[r]=true;},
+  skill(S,s,a,now){
+    phase(S,'play');need(s!==S.fs,'專家不用選，等大家選完');need(S.duty,'現在不是選技能的時候');need(!S.duty.done.includes(s),'你已經選好了，等其他人選完');
+    const r=S.seats[s].role;if(has(SKILL,r))S.duty.pick[s]=SKILL[r].ok(S,s,a);else{need(players(S).includes(a.seat),'請選一位玩家');S.duty.pick[s]={seat:a.seat};}
+    S.duty.done.push(s);if(S.pend&&S.pend.k==='duty')flow(S,'go',now);},
   finish(S,s){
     phase(S,'play');need(s==='host'||s===S.fs,'專家或房主才能公布真相');need(S.round>=S.max,'還沒到最後一輪，不能公布真相');
     need(!S.pend,'請先處理完目前這張牌');need(!dark(S),'全城停電中，等大家都發言完再公布');need(!S.sp,'還有人沒發言，等大家都講完再公布');over(S,'bad','timeout');},
@@ -4794,6 +4804,7 @@ const ACT={
   force(S,s,a,now){                                                    // 房主代選：走一樣的規則，只是選擇是隨機的
     need(s==='host','只有房主可以代選');if(a.e!==undefined&&a.e!==S.evn)return;  // 確認視窗開太久、牌已經換了：當作沒事
     phase(S,'play');const p=S.pend;need(p,'現在沒有卡住的步驟');log(S,'force');
+    if(p.k==='duty')return waiting(S).forEach(i=>{const r=S.seats[i].role;ACT.skill(S,i,has(SKILL,r)?SKILL[r].auto(S,i):{seat:any(S,players(S))},now);});
     if(p.k!=='ev')return ACT.tile(S,S.fs,{rm:anyTile(S),o:spare(S,p.tile)},now);
     if(p.id!==3&&p.id!==7)return ACT.ev(S,S.fs,EV[p.id].auto(S),now);
     players(S).filter(i=>!p.done.includes(i)).forEach(i=>{const x=S.seats[i];
@@ -4816,7 +4827,7 @@ const pub=S=>{
   const V=only(S,['ver','phase','fs','order','sp','point','round','max','jam','evn']);
   V.cfg=only(S.cfg,Object.keys(DEF));V.final=S.round>=S.max;V.black=dark(S);V.rep=only(S.rep,['cause','loc','sc']);
   V.open=S.phase==='night'||S.phase==='report1'?null:S.open;V.deckN=S.deck.length;V.seenN=S.seen.length;
-  V.pend=S.pend&&only(S.pend,['k','tile','id','tiles','done']);
+  V.pend=S.pend&&only(S.pend,['k','tile','id','tiles','done']);V.duty=S.duty&&only(S.duty,['done']);
   V.seats=S.seats.map(x=>only(x,['name','w','c','badge','outW','outC']));V.ev=S.ev.map(e=>only(e,EVF));V.win=S.win;
   if(S.phase==='kill'||S.phase==='end'){V.culprit=who(S,'murderer');V.key=S.key;}
   if(S.phase==='end'){V.roles=S.seats.map(x=>x.role);V.evil=S.evil;V.sus=S.sus;}
@@ -4972,6 +4983,7 @@ class Host{
     else if(m.seat==='host'){if(cid!=='host')err='只有房主可以這樣做';else{const r=E.act(this.S,'host',m.a,Date.now());if(!r.ok)err=r.err;}}
     else if(!Number.isInteger(m.seat)||this.L.seats[m.seat]?.cid!==cid)err='這不是你的座位';
     else{const r=E.act(this.S,m.seat,m.a,Date.now());if(!r.ok)err=r.err;}
+    if(!err&&this.local&&this.S&&this.S.duty)this.S.seats.forEach((x,i)=>{if(!['fs','lab','profiler','insider','eraser'].includes(x.role))E.act(this.S,i,{t:'skill',seat:i},Date.now());});   // 單機試玩：掩護用的選擇自動帶過
     if(!err)this.change(quiet);else if(quiet)this.dirty=true;return err;}
   async recv(m){if(m.to!=='host')return;const c=m.cid;if(typeof c!=='string'||!/^p[a-z0-9]{8}$/.test(c))return;
     if(m.pub&&this.pubs[c]!==m.pub){if(this.pubs[c]||typeof m.pub!=='string')return;this.pubs[c]=m.pub;}
@@ -5077,7 +5089,7 @@ const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const LS={get:k=>store.get('cs-'+k),set:(k,v)=>store.set('cs-'+k,v),del:k=>store.del('cs-'+k)};
 const SIDE={good:'好人',bad:'兇手陣營',neutral:'中立'};
 const U={net:null,kind:null,L:null,G:null,seat:null,game:null,sheet:null,d:{},dk:'',flip:false,board:false,point:false,marks:{},mk:'',hidex:!!LS.get('hidex'),
-  sol:false,evAt:null,moms:[],later:[],nn:{},mom:null,need:'',table:false,joinAt:0,err:'',form:{name:LS.get('name')||'',code:''},busy:false,peek:false,browse:{tab:'w',pack:'',q:''},tap:{t:0,x:0,y:0}};
+  sol:false,evAt:null,moms:[],later:[],sk:{},news:{},seenNotes:{},mom:null,need:'',table:false,joinAt:0,err:'',form:{name:LS.get('name')||'',code:''},busy:false,peek:false,browse:{tab:'w',pack:'',q:''},tap:{t:0,x:0,y:0}};
 window.CSUI=U;
 
 /* ---- 小零件 ---- */
@@ -5205,7 +5217,7 @@ const badge=x=>x.badge>0?`<span class="bdg" title="還能破案 ${x.badge} 次">
 function roleSeen(i){ /* 我有權知道的身分 */
   const P=me(),V=U.G.V;if(V.roles)return V.roles[i];if(!P)return V.fs===i?'fs':null;if(P.role==='fs'&&!U.sol)return null;const k=P.role==='fs'&&P.know.find(x=>x.s===i);return k?k.role:null;}
 function tray(i,V,o={}){
-  const x=V.seats[i],P=me(),m=marksNow(),talk=V.sp&&V.order[V.sp.i]===i,pt=V.point?V.point.cards:[],role=roleSeen(i),K=P&&P.role==='fs'&&U.sol&&P.key||V.key||null;
+  const x=V.seats[i],P=me(),m=marksNow(),talk=V.sp&&!V.pend&&V.order[V.sp.i]===i,pt=V.point?V.point.cards:[],role=roleSeen(i),K=P&&P.role==='fs'&&U.sol&&P.key||V.key||null;
   const one=(id,k)=>card(id,{a:o.a||(U.point?'pt':'mark'),mark:m[id],out:x[k==='w'?'outW':'outC'].includes(id),pt:pt.includes(id),key:K&&(K.w===id||K.c===id)});
   const all=[...x.w,...x.c],gone=U.hidex&&all.every(id=>m[id]==='x'||x.outW.includes(id)||x.outC.includes(id));
   return `<section class="tray ${talk?'talk':''} ${i===U.seat?'mine':''}" data-k="s${i}" id="seat${i}"><header>${sface(i)}<h3>${esc(x.name)}</h3>${badge(x)}${i===U.seat?'<span class="chip">你</span>':''}${talk?`<span class="chip hot">${ico('talk')}發言中</span>`:''}${role&&ROLES[role]?`<span class="chip role ${ROLES[role].side}">${ico('r_'+role)}${ROLES[role].n}</span>`:''}${offline(i)?`<span class="chip off">${ico('off')}離線</span>`:''}<button type="button" class="ib" data-a="zoom" data-s="${i}" aria-label="放大看${esc(x.name)}的牌">${ico('zoom')}</button></header>`
@@ -5213,7 +5225,7 @@ function tray(i,V,o={}){
 }
 function tableHTML(V){
   const spec=U.seat==null,P=me(),can=P&&P.can.point;
-  const order=V.phase==='play'?`<div class="order" role="group" aria-label="發言順序，點名字跳到他的牌">${V.order.map((s,i)=>`<button type="button" data-a="jump" data-s="${s}" class="${V.sp?(i===V.sp.i?'cur':i<V.sp.i?'done':''):''}">${V.sp&&i<V.sp.i?ico('check'):sface(s)}${nm(s)}${V.seats[s].badge?'':ico('nobadge')}</button>`).join('')}</div>`:'';
+  const order=V.phase!=='kill'&&V.phase!=='end'?`<div class="order" role="group" aria-label="發言順序，點名字跳到他的牌"><span class="ol">${V.cfg.turn==='rotate'&&V.round?'這輪':''}發言順序</span>${V.order.map((s,i)=>`<button type="button" data-a="jump" data-s="${s}" class="${V.sp&&!V.pend?(i===V.sp.i?'cur':i<V.sp.i?'done':''):''}">${V.sp&&!V.pend&&i<V.sp.i?ico('check'):sface(s)}${nm(s)}${V.seats[s].badge?'':ico('nobadge')}</button>`).join('')}</div>`:'';
   const tools=spec?'':`<div class="tools">${U.point?`<p class="hint hot">${ico('point')}點牌就會亮給大家看，最多 8 張</p>${btn('ptdone','指完了',{c:'sm'})}`:`<p class="hint">${ico('hand')}點牌標可疑或排除，長按看大圖。</p>${btn('hidex',U.hidex?'顯示全部':'隱藏排除的牌',{c:'sm',i:U.hidex?'eye':'eyeoff',on:U.hidex})}`}</div>`;
   /* 觀戰大螢幕：正在發言（或正在指牌）的人，牌放大在最上面 */
   let spot='';if(spec&&big()&&V.phase==='play'&&!V.pend){const p=V.point,s=p?p.s:V.sp?V.order[V.sp.i]:null;
@@ -5222,15 +5234,28 @@ function tableHTML(V){
 }
 
 /* ---- 誰要做事（單機試玩自動跳座位、輪到你的提示）---- */
+const dutyLeft=V=>V.duty?V.order.filter(i=>!V.duty.done.includes(i)):[];   // 還沒選技能的人
+const sk=()=>U.sk.seat===U.seat?U.sk:U.sk={seat:U.seat};                                      // 選到一半的技能（換座位就重來）
+const mySkill=()=>{const P=me();return !!(P&&P.can.skill&&!sk().sent);};
 function needSeats(V,by){
   const all=V.seats.map((_,i)=>i),is=r=>all.filter(i=>by[i]&&by[i].role===r);
   if(V.phase==='night'||V.phase==='kill')return is('murderer');
   if(V.phase==='report1'||V.phase==='report2')return[V.fs];
   if(V.phase!=='play')return[];
-  if(V.pend){if(V.pend.k==='ev'&&[3,7].includes(V.pend.id))return V.order.filter(i=>!V.pend.done.includes(i));return[V.fs];}
+  const du=dutyLeft(V);if(V.pend){if(V.pend.k==='duty')return du;return V.pend.k==='ev'&&[3,7].includes(V.pend.id)?[...du,...V.order.filter(i=>!V.pend.done.includes(i))]:[V.fs,...du];}
   return V.sp?[V.order[V.sp.i]]:[V.fs];
 }
-const needKey=V=>[V.phase,V.round,V.pend?V.pend.k+(V.pend.id||V.pend.tile)+(V.pend.done||[]).length:'',V.sp?V.sp.i:'-'].join('|');
+const needKey=V=>[V.phase,V.round,V.pend?V.pend.k+(V.pend.id||V.pend.tile)+(V.pend.done||[]).length:'',V.sp?V.sp.i:'-',V.duty?V.duty.done.length:''].join('|');
+/* 連線時的「輪到你」提示音：只有真的換成輪到我才響一次。別人選好、進度變了都不算 */
+const turnKey=(V,i)=>!i.mine?'':[V.phase,V.round,i.t,U.seat===V.fs&&V.pend?V.pend.k+(V.pend.id||V.pend.tile):'',V.sp?V.sp.i:''].join('|');
+/* 專家換圖板或處理事件時，下方列寫什麼 */
+function pendInfo(V,P,p,s,fs,imFs){
+    if(p.k==='tile'||p.k==='add')return imFs?{t:'輪到你放新圖板',mine:true}:{t:`${fs} 正在換圖板`};
+    const e=eventOf(p.id)||{n:''},E1=`事件「${esc(e.n)}」：`;
+    if(p.id===3||p.id===7){const w=V.order.filter(i=>!p.done.includes(i)),x=p.id===3;return P&&!imFs&&!p.done.includes(s)?{t:x?'輪到你選一張圖板':'輪到你排除一張線索',mine:true,s:`${p.done.length}/${V.order.length} 人選好`}:{t:E1+`等 ${w.slice(0,3).map(nm).join('、')}${w.length>3?` 等 ${w.length} 人`:''} ${x?'選圖板':'排除線索'}`};}
+    const what={1:'改一張圖板的標記',2:'決定要不要給警徽',4:'換兩張場景圖板',5:'從新圖板裡挑一張',8:'挑一張圖板加進來',9:'換地點卡'}[p.id]||'處理事件';
+    return imFs?{t:'輪到你'+what,mine:true}:{t:`${E1}${fs} 正在${what}`};
+}
 function nowInfo(){
   const V=U.G.V,P=me(),s=U.seat,fs=nm(V.fs),imFs=s===V.fs,n=V.seats.length;
   if(V.phase==='night'){if(P&&!P.seen)return{t:'點牌看你的身分',mine:true};return{t:'等兇手選好兇器和線索',s:'兇手請點開身分牌'};}
@@ -5238,14 +5263,10 @@ function nowInfo(){
   if(V.phase==='report2')return imFs?{t:'輪到你標記場景圖板',mine:true}:{t:`${fs} 正在標記四張場景圖板`};
   if(V.phase==='kill')return P&&P.role==='murderer'?{t:'選一個人滅口',mine:true}:{t:`${nm(V.culprit)} 正在猜誰是目擊者`};
   if(V.phase==='end')return{t:'遊戲結束'};
-  const p=V.pend;
-  if(p){
-    if(p.k==='tile'||p.k==='add')return imFs?{t:'輪到你放新圖板',mine:true}:{t:`${fs} 正在換圖板`};
-    const e=eventOf(p.id)||{n:''},E1=`事件「${esc(e.n)}」：`;
-    if(p.id===3||p.id===7){const w=V.order.filter(i=>!p.done.includes(i)),x=p.id===3;return P&&!imFs&&!p.done.includes(s)?{t:x?'輪到你選一張圖板':'輪到你排除一張線索',mine:true,s:`${p.done.length}/${V.order.length} 人選好`}:{t:E1+`等 ${w.slice(0,3).map(nm).join('、')}${w.length>3?` 等 ${w.length} 人`:''} ${x?'選圖板':'排除線索'}`};}
-    const what={1:'改一張圖板的標記',2:'決定要不要給警徽',4:'換兩張場景圖板',5:'從新圖板裡挑一張',8:'挑一張圖板加進來',9:'換地點卡'}[p.id]||'處理事件';
-    return imFs?{t:'輪到你'+what,mine:true}:{t:`${E1}${fs} 正在${what}`};
-  }
+  const p=V.pend,du=dutyLeft(V),dn=V.duty?`選技能：${V.order.length-du.length} / ${V.order.length} 人選好`:'';
+  if(mySkill())return{t:'輪到你選，選完才進第 2 輪',mine:true,s:dn};
+  if(p&&p.k==='duty'){const w=du.filter(i=>i!==s);return{t:w.length?`等 ${w.slice(0,3).map(nm).join('、')}${w.length>3?` 等 ${w.length} 人`:''} 選好`:'等大家選好',s:dn};}
+  if(p){const r=pendInfo(V,P,p,s,fs,imFs);return V.duty&&!r.s?{...r,s:dn}:r;}
   const dark=V.black?'全城停電，大家講完前不能破案':'';
   if(V.sp){const k=V.order[V.sp.i],nx=V.order[V.sp.i+1];return{t:k===s?'輪到你發言':`輪到 ${nm(k)} 發言`,mine:k===s,cd:true,s:dark||(nx!=null?`下一位 ${nm(nx)}`:'講完就自由討論')};}
   return{t:V.final?'最後一輪，自由討論':'自由討論',s:V.final?'最後機會，沒人破案就是兇手贏':imFs?`聊完由你${V.jam?'':'換新圖板，'}進入第 ${V.round+1} 輪`:`聊完由 ${fs} ${V.jam?'':'換新圖板，'}進入第 ${V.round+1} 輪`};
@@ -5272,6 +5293,7 @@ function knowHTML(P,V){
     if(n.k==='prof')L.push(`${r}${n.seats.map(nn).join(' 和 ')}，${n.hit?'<b>至少一人是兇手陣營</b>':'<b>兩人都不是兇手陣營</b>'}。`);
     if(n.k==='pros')L.push(`${r}你破案失敗，兇手、兇器、線索三樣裡說對 <b>${n.n}</b> 樣。`);
     if(n.k==='evil'&&P.role==='fs')L.push(`${r}完美犯案，${n.yes?'<b>你變成兇手陣營</b>':'沒事，你還是好人'}。`);
+    if(n.k==='dud')L.push(`${r}${P.role==='eraser'?'這輪就是最後一輪，放火沒有作用':'你選的人已經先失去警徽了，這次沒有作用'}。`);
     if(n.k==='conf')L.push(`${r}已經有 <b>${n.n}</b> 個人指控過你${n.n>1?'，你達成自己的勝利了':'，再 1 個就贏'}。`);});
   return(L.length?`<ul class="know">${L.map(x=>`<li>${x}</li>`).join('')}</ul>`:'')+(P.key&&P.role!=='fs'?`<div class="keyrow"><span>關鍵證據</span>${card(P.key.w)}${card(P.key.c)}</div>`:'');
 }
@@ -5321,6 +5343,7 @@ const locs=V=>LOCS.filter(l=>l.p!=='more'||V.cfg.more);
 function taskHTML(V,P){
   if(!P)return'';const d=U.d,fs=P.role==='fs',wrap=(t,sub,body,b)=>`<section class="panel act task"><h2>${t}</h2>${sub?`<p>${sub}</p>`:''}${body}<div class="btns">${b}</div></section>`;
   const sub=(a,ok,t,no)=>btn(a,ok?t:no,{c:'y',off:!ok});
+  if(V.phase==='play'&&P.can.skill)return sk().sent?'':skillHTML(V,P,wrap,sub);
   if(V.phase==='report1'&&fs){
     const l=d.loc;return wrap('初步報告','先選死因，再從地點卡裡挑一張、點一個最接近的詞。公布前都可以改。',
       `<h4>死因</h4><div class="tiles one">${tile({t:'cause'},{pick:'cause',sel:d.cause})}</div><h4>地點，選一張卡上的一個詞</h4><div class="tiles">${locs(V).map(x=>tile({t:x.id},{pick:'loc',sel:l&&l.t===x.id?l.o:null,dim:l&&l.t!==x.id})).join('')}</div>`,
@@ -5423,7 +5446,7 @@ const PK=()=>Object.keys(PACKS).filter(k=>k!=='base');
 function lobbyRight(){
   const L=U.L,c=L.cfg,n=lobbyN(L),err=E.check(c,n);
   const evn=k=>EVENTS.filter(e=>k==='all'||e.p==='base').length;
-  if(!isHost())return `<section class="panel"><h2>房主的設定</h2><dl class="sum"><dt>角色</dt><dd>${c.roles.length?c.roles.map(r=>`<span class="chip role ${ROLES[r].side}">${ico('r_'+r)}${ROLES[r].n}</span>`).join(''):'只有專家、兇手和調查員'}</dd><dt>事件卡</dt><dd>${{off:'不用',base:'原版 7 張',all:'全部 12 張'}[c.events]}</dd><dt>牌組</dt><dd>${['base',...c.packs].map(p=>PACKS[p]?PACKS[p].n:'').join('、')}${c.more?'，加擴充圖板':''}</dd><dt>張數</dt><dd>每人 ${c.hand} 張兇器、${c.hand} 張線索</dd><dt>輪數</dt><dd>${c.rounds} 輪</dd><dt>發言</dt><dd>${c.timer?`每人 ${c.timer<0?E.auto(n):c.timer} 秒`:'不計時'}</dd><dt>滅口成功</dt><dd>${c.kill==='win'?'兇手陣營獲勝':'算平手'}</dd></dl><p class="note">等房主按開始。</p></section>`;
+  if(!isHost())return `<section class="panel"><h2>房主的設定</h2><dl class="sum"><dt>角色</dt><dd>${c.roles.length?c.roles.map(r=>`<span class="chip role ${ROLES[r].side}">${ico('r_'+r)}${ROLES[r].n}</span>`).join(''):'只有專家、兇手和調查員'}</dd><dt>事件卡</dt><dd>${{off:'不用',base:'原版 7 張',all:'全部 12 張'}[c.events]}</dd><dt>牌組</dt><dd>${['base',...c.packs].map(p=>PACKS[p]?PACKS[p].n:'').join('、')}${c.more?'，加擴充圖板':''}</dd><dt>張數</dt><dd>每人 ${c.hand} 張兇器、${c.hand} 張線索</dd><dt>輪數</dt><dd>${c.rounds} 輪</dd><dt>發言</dt><dd>${c.timer?`每人 ${c.timer<0?E.auto(n):c.timer} 秒`:'不計時'}，${c.turn==='rotate'?'每輪換下一位先說':'順序整局固定'}</dd><dt>滅口成功</dt><dd>${c.kill==='win'?'兇手陣營獲勝':'算平手'}</dd></dl><p class="note">等房主按開始。</p></section>`;
   const sw=(a,on,t,d,x)=>`<button type="button" class="sw" data-a="${a}" ${x||''} role="switch" aria-checked="${on}"><span><b>${t}</b>${d?`<small>${esc(d)}</small>`:''}</span><i></i></button>`;
   return `<section class="panel"><header class="ph"><h2>可選角色</h2>${btn('suggest',`用 ${n} 人推薦配置`,{c:'sm',i:'star',off:n<4})}</header><p>一定會有鑑證專家、兇手和調查員。最多可以再加 ${Math.max(0,n-3)} 個角色，現在加了 ${c.roles.length} 個。</p>
     <div class="rolegrid">${OPT_ROLES.map(r=>{const x=ROLES[r],on=c.roles.includes(r);return `<button type="button" class="rc ${x.side} ${on?'on':''}" data-a="role" data-r="${r}" role="switch" aria-checked="${on}">${pic(x.i)}<span><b>${x.n}</b>${sideChip(x.side)}<small>${esc(x.d)}</small></span>${on?ico('check','ck'):''}</button>`;}).join('')}</div>${err?`<p class="err" role="status">${ico('warn')}${esc(err)}</p>`:''}</section>
@@ -5432,6 +5455,7 @@ function lobbyRight(){
     <div class="swl">${PK().map(p=>sw('pack',c.packs.includes(p),PACKS[p].n,PACKS[p].d,`data-p="${p}"`)).join('')}${sw('more',c.more,'擴充圖板','加入更多地點和場景')}</div>
     <div class="ln"><span><b>每人幾張</b><small>兇器和線索各這麼多張</small></span>${seg('cfg',c.hand,[[3,'3 張'],[4,'4 張'],[5,'5 張']],'hand')}</div>
     <div class="ln"><span><b>輪數</b></span>${seg('cfg',c.rounds,[[3,'3 輪'],[4,'4 輪']],'rounds')}</div>
+    <div class="ln"><span><b>發言順序</b><small>${c.turn==='rotate'?'先後關係不變，每輪由下一位先說':'開局抽一次，整局都一樣'}</small></span>${seg('cfg',c.turn,[['fixed','整局固定'],['rotate','每輪換人先說']],'turn')}</div>
     <div class="ln"><span><b>發言計時</b><small>${c.timer<0?`${Math.max(n,4)} 人玩，每人 ${E.auto(n)} 秒。`:''}時間到只會提醒，不會自動換人</small></span>${seg('cfg',c.timer,[[-1,'看人數'],[0,'不計時'],[45,'45 秒'],[60,'60 秒'],[90,'90 秒'],[120,'120 秒']],'timer')}</div>
     <div class="ln"><span><b>兇手滅口成功</b><small>破案後兇手猜中目擊者時</small></span>${seg('cfg',c.kill,[['draw','算平手'],['win','兇手獲勝']],'kill')}</div></section>`;
 }
@@ -5473,7 +5497,7 @@ function dockHTML(){
   const V=U.G.V,P=me(),i=nowInfo(),imFs=P&&P.role==='fs',H=isHost()&&!local();
   if(V.phase==='end')return `<div class="now"><p><b>${isHost()?'要再玩一局嗎？':'等房主開下一局'}</b></p>${btn('table',U.table?'看結局':'看牌桌',{c:''})}${isHost()?btn('again','再來一局',{c:'y',i:'again'}):''}</div>`;
   /* 少了誰就卡住：夜晚不能說是兇手，所以列出所有斷線的人 */
-  let go='';const all7=V.pend&&V.pend.k==='ev'&&[3,7].includes(V.pend.id),gone=(V.phase==='night'?V.seats.map((_,s)=>s):V.phase==='kill'?[V.culprit]:all7?V.order.filter(s=>!V.pend.done.includes(s)):V.phase==='play'&&!V.pend&&V.sp?[V.fs,V.order[V.sp.i]]:[V.fs]).filter(offline);
+  let go='';const all7=V.pend&&V.pend.k==='ev'&&[3,7].includes(V.pend.id),gone=(V.pend&&V.pend.k==='duty'?dutyLeft(V):V.phase==='night'?V.seats.map((_,s)=>s):V.phase==='kill'?[V.culprit]:all7?V.order.filter(s=>!V.pend.done.includes(s)):V.phase==='play'&&!V.pend&&V.sp?[V.fs,V.order[V.sp.i]]:[V.fs]).filter(offline);
   if(H&&gone.length&&V.phase!=='play')go=btn('open','交給別的裝置',{c:'sm',i:'swap',d:{k:'assign'}});
   if(V.phase==='play'){
     if(V.pend){if(H&&gone.length)go=btn('force?','替他選',{c:'sm'});}
@@ -5484,8 +5508,8 @@ function dockHTML(){
   const cd=i.cd&&V.cfg.timer?`<span class="cd" data-cd></span>`:'';
   const now=`<div class="now ${(go.match(/<button/g)||[]).length>1||imFs&&go?'two':''} ${i.mine?'mine':''} ${V.black?'blk':''}">${i.mine?tent('!','bob'):''}<p><b>${i.t}</b>${gone.length?`<small>${gone.map(nm).join('、')} 斷線了${H?'':'，等他回來或請房主處理'}</small>`:i.s?`<small>${i.s}</small>`:''}</p>${cd}${go}${cd?'<i class="rule" data-rule></i>':''}</div>`;
   let k='';
-  if(P&&!imFs&&V.phase!=='night')k=`<div class="keys"><button type="button" class="k" data-hold="peek" aria-label="按住看我的身分">${ico('print')}<span>按住看身分</span></button>`
-    +(V.phase==='play'?`<button type="button" class="k" data-a="open" data-k="skill">${ico('bolt')}<span>技能</span></button><button type="button" class="k ${U.point?'on':''}" data-a="point" aria-pressed="${U.point}"${P.can.point?'':' disabled'}>${ico('point')}<span>指給大家看</span></button><button type="button" class="k go" data-a="accuse"${P.can.accuse?'':' data-no="1"'}>${ico('gavel')}<span>${V.seats[U.seat].badge?'正式破案':'警徽用完'}</span></button>`:'')+'</div>';
+  if(P&&!imFs&&V.phase!=='night')k=`<div class="keys"><button type="button" class="k" data-hold="peek" aria-label="按住看我的身分${U.news[U.seat]?'，有新消息':''}">${ico('print')}<span>按住看身分</span>${U.news[U.seat]?'<i class="new"></i>':''}</button>`
+    +(V.phase==='play'?`<button type="button" class="k ${U.point?'on':''}" data-a="point" aria-pressed="${U.point}"${P.can.point?'':' disabled'}>${ico('point')}<span>指給大家看</span></button><button type="button" class="k go" data-a="accuse"${P.can.accuse?'':' data-no="1"'}>${ico('gavel')}<span>${V.seats[U.seat].badge?'正式破案':'警徽用完'}</span></button>`:'')+'</div>';
   return now+k;
 }
 
@@ -5507,7 +5531,7 @@ const SHEET={
   player(){const V=U.G.V,i=U.sheet.s,x=V.seats[i],m=marksNow(),all=[...x.w,...x.c],P=me();
     const one=(id,k)=>card(id,{a:'mark',mark:m[id],c:'lg',out:x[k].includes(id),pt:V.point&&V.point.cards.includes(id)});
     return head(`${esc(x.name)} 的牌`)+`<div class="bd"><div class="pick big h${x.w.length}">${x.w.map(id=>one(id,'outW')).join('')}${x.c.map(id=>one(id,'outC')).join('')}</div>${U.seat!=null?`<div class="btns">${btn('exall',all.every(id=>m[id]==='x')?'取消排除':'全部排除',{i:'ban',d:{s:i}})}${P&&P.can.accuse&&i!==U.seat&&i!==V.fs?btn('acc1',`指控 ${esc(x.name)}`,{i:'gavel',d:{s:i}}):''}</div>`:''}</div>`;},
-  accuse:accuseHTML,skill:skillHTML,
+  accuse:accuseHTML,
   assign(){const V=U.G.V,s=U.sheet.s;if(s==null)return head('交出哪個座位')+`<div class="bd"><p>有人換手機或斷線回不來時，把他的座位交給另一台裝置。對方會看到這個座位的身分，紀錄裡也會寫。</p><div class="ppl">${V.seats.map((x,i)=>person(i,'as1',false,{t:offline(i)?'離線':''})).join('')}</div></div>`;
     return head(`把 ${nm(s)} 的座位交給誰`)+`<div class="bd"><div class="ppl">${U.L.order.filter(c=>U.L.people[c]).map(c=>`<button type="button" class="pp" data-a="as2" data-cid="${esc(c)}">${ico(c==='host'?'crown':'user')}<b>${esc(U.L.people[c].name)}</b><small>${U.L.people[c].on===false?'離線':U.L.seats.some(x=>x.cid===c)?'已有座位':'觀戰'}</small></button>`).join('')}</div></div>`;},
 };
@@ -5519,18 +5543,16 @@ function accuseHTML(){
   const row=(k,outs)=>`<div class="pick h${x[k].length}">${x[k].map(id=>card(id,{a:'accc',key2:k,on:d[k]===id,mark:m[id],out:outs.includes(id),off:outs.includes(id)})).join('')}</div>`;
   return head('正式破案')+`<div class="bd acc"><h4>誰是兇手</h4><div class="ppl">${V.order.filter(i=>i!==U.seat).map(i=>person(i,'accs',d.s===i)).join('')}</div>${x?`<h4 class="tw">${esc(x.name)} 用的兇器</h4>${row('w',x.outW)}<h4 class="tc">${esc(x.name)} 留下的線索</h4>${row('c',x.outC)}`:''}</div><footer class="btns">${btn('sure2',ok?'下一步，確認指控':!x?'先選兇手':!d.w?'還沒選兇器':'還沒選線索',{c:'y',off:!ok})}</footer>`;
 }
-function skillHTML(){
-  const V=U.G.V,P=me(),d=U.sheet,has=['lab','insider','profiler','eraser'].includes(P.role),r=ROLES[P.role];
-  const no=t=>head('技能')+`<div class="bd"><p>${t}</p><div class="btns">${btn('close','知道了')}</div></div>`;
-  if(!has)return no('你的身分沒有要按的技能。');
-  if(d.wait&&P.notes.length<d.wait)return no('正在等結果，通常幾秒就會出來。');
-  if(!P.can.skill)return no(P.notes.length&&V.round>1&&P.role!=='eraser'?'技能用過了，結果在這裡。':V.round<2?'第 2 輪開始才能用技能。':P.role==='eraser'&&V.final?'已經是最後一輪，用了也沒有效果。':P.role==='eraser'&&V.pend?'等專家處理完這張牌再用。':'這局的技能已經用過了。')
-    .replace('</p>',`</p>${P.notes.length?knowHTML(P,V):''}`);
-  if(P.role==='eraser')return head('技能：放火')+`<div class="bd"><p>${esc(r.d)}</p><p>每局只能用一次。</p><div class="btns">${btn('close','先不要')}${btn('sk!','放火燒鑑識室',{c:'r',i:'fire'})}</div></div>`;
-  if(P.role==='insider'){const c=V.order.filter(i=>i!==U.seat&&V.seats[i].badge>0);return head('技能：拔掉警徽')+`<div class="bd"><p>選一個人拔掉 1 枚警徽，會公告誰失去警徽，但不會說是你做的。每局一次。</p><div class="ppl">${c.map(i=>person(i,'sks',d.s===i)).join('')}</div></div><footer class="btns">${btn('sk!',d.s!=null?`拔掉 ${nm(d.s)} 的警徽`:'先選一個人',{c:'y',off:d.s==null})}</footer>`;}
-  if(P.role==='profiler'){const a=d.a||[];return head('技能：側寫')+`<div class="bd"><p>選 2 個人，只有你會知道裡面有沒有兇手陣營的人。每局一次。</p><div class="ppl">${V.order.filter(i=>i!==U.seat).map(i=>person(i,'sk2',a.includes(i))).join('')}</div></div><footer class="btns">${btn('sk!',a.length===2?`側寫 ${a.map(nm).join(' 和 ')}`:`還要選 ${2-a.length} 個人`,{c:'y',off:a.length!==2})}</footer>`;}
-  const s=d.s,x=s!=null?V.seats[s]:null,m=marksNow();
-  return head('技能：化驗')+`<div class="bd"><p>選一張牌化驗，只有你會知道是不是關鍵證據。每局一次。</p><h4>誰面前的牌</h4><div class="ppl">${V.order.map(i=>person(i,'sks',s===i)).join('')}</div>${x?`<div class="pick big h${x.w.length}">${[...x.w,...x.c].map(id=>{const o=x.outW.includes(id)||x.outC.includes(id);return card(id,{a:'skc',on:d.c===id,out:o,off:o,mark:m[id]});}).join('')}</div>`:''}</div><footer class="btns">${btn('sk!',d.c?`化驗「${cname(d.c)}」`:'先選一張牌',{c:'y',off:!d.c})}</footer>`;
+/* 第 1 輪結束後，專家以外每個人都要選一次。打開前每台裝置長得一樣；沒技能的人也要選，才看不出誰有技能 */
+function skillHTML(V,P,wrap,sub){
+  const d=sk(),others=V.order.filter(i=>i!==U.seat),ppl=(L,a,on)=>`<div class="ppl">${L.map(i=>person(i,a,on(i))).join('')}</div>`;
+  if(!d.open&&!local())return wrap('第 2 輪開始前的選擇','每個人都要選一次。有技能的人選的，第 2 輪一開始就會發動。先確定旁邊沒有人在看。','',btn('skopen','打開我的選擇',{c:'y',i:'print'}));
+  if(P.role==='lab'){const s=d.s,x=s!=null?V.seats[s]:null,m=marksNow();
+    return wrap('化驗一張牌','第 2 輪一開始，你的身分卡會寫這張是不是關鍵證據。只有你看得到。',`<h4>誰面前的牌</h4>${ppl(V.order,'sks',i=>s===i)}${x?`<div class="pick big h${x.w.length}">${[...x.w,...x.c].map(id=>{const o=x.outW.includes(id)||x.outC.includes(id);return card(id,{a:'skc',on:d.c===id,out:o,off:o,mark:m[id]});}).join('')}</div>`:''}`,sub('sk!',d.c,`化驗「${d.c?cname(d.c):''}」`,s==null?'先選一個人':'先選一張牌'));}
+  if(P.role==='profiler'){const a=d.a||[];return wrap('側寫兩個人','第 2 輪一開始，你的身分卡會寫這兩人裡面有沒有兇手陣營的人。只有你看得到。',ppl(others,'sk2',i=>a.includes(i)),sub('sk!',a.length===2,`側寫 ${a.map(nm).join(' 和 ')}`,`還要選 ${2-a.length} 個人`));}
+  if(P.role==='insider')return wrap('拔掉一個人的警徽','第 2 輪一開始會公告誰失去警徽，但不會說是你做的。',ppl(others.filter(i=>V.seats[i].badge>0),'sks',i=>d.s===i),sub('sk!',d.s!=null,`拔掉 ${d.s!=null?nm(d.s):''} 的警徽`,'先選一個人'));
+  if(P.role==='eraser')return wrap('放火燒鑑識室','第 2 輪一開始會公告失火，第 3 輪就沒有新圖板。不會說是你做的。','',btn('sk!','放火',{c:'y',i:'fire'}));
+  return wrap('你最懷疑誰？','你的身分沒有技能，選誰都不會公開，也沒有作用。每個人都要選，別人才看不出誰有技能。',ppl(others,'sks',i=>d.s===i),sub('sk!',d.s!=null,'選好了','先選一個人'));
 }
 function browseHTML(){
   const b=U.browse,T=[['w','兇器'],['c','線索'],['t','圖板'],['e','事件'],['r','角色']];let h='',f='';
@@ -5548,10 +5570,11 @@ function rulesHTML(){
   return `
 <p>4 到 12 人。每個人用自己的裝置看牌，用語音或面對面討論。</p>
 <h3>目標</h3><p>兇手從自己面前選了一張<span class="tw">兇器</span>和一張<span class="tc">線索</span>當關鍵證據。好人要說中<b>兇手、兇器、線索</b>三樣，兇手陣營要撐到最後。</p>
-<h3>怎麼進行</h3><ol><li>夜晚：每個人看自己的身分，兇手選好關鍵證據。</li><li>報告：鑑證專家知道真相，但不能說話，只能在圖板上選詞提示。先公布死因和地點，再公布四張場景圖板。</li><li>討論：大家輪流發言，然後自由討論。專家換一張新圖板，就進入下一輪。</li><li>最後一輪結束還沒破案，兇手陣營獲勝。</li></ol>
+<h3>怎麼進行</h3><ol><li>夜晚：每個人看自己的身分，兇手選好關鍵證據。</li><li>報告：鑑證專家知道真相，但不能說話，只能在圖板上選詞提示。先公布死因和地點，再公布四張場景圖板。</li><li>討論：大家輪流發言，然後自由討論。專家換一張新圖板，就進入下一輪。發言順序開局就排好，看設定是整局固定，還是每輪換下一位先說。</li><li>最後一輪結束還沒破案，兇手陣營獲勝。</li></ol>
 <h3>正式破案</h3><p>每人開局有 1 枚警徽。有警徽的人隨時可以破案，不用等輪到自己。說一個人，加上他面前的一張兇器和一張線索。三樣全對就破案。有錯就失去警徽，而且不會說錯在哪裡。好人的警徽全部用完，兇手陣營馬上獲勝。</p>
 <h3>滅口</h3><p>有目擊者的局，破案後兇手還有一次機會猜誰是目擊者。猜中的話，看設定是平手還是兇手陣營獲勝。</p>
 <h3>圖板怎麼看</h3><p>黃色號碼牌壓著的詞就是專家的提示，數字是第幾輪放的。一張圖板可能在提示兇器，也可能在提示線索。</p>
+<h3>技能</h3><p>第 1 輪結束、專家換圖板的時候，其他人同時各選一次。有技能的人選的，第 2 輪一開始就會發動，結果寫在身分卡上。沒有技能的人也要選，但沒有作用，只是讓別人看不出誰有技能。</p>
 <h3>記號</h3><p>點桌上的牌可以標記可疑或排除，只有你自己看得到。輪到你發言時按「指給大家看」，點到的牌會亮給所有人看。</p>
 ${rfold('roles',V?'這局的角色':'角色',ro.length,()=>ro.map(r=>`<p class="rl">${pic(ROLES[r].i)}<span><b>${ROLES[r].n}</b>${sideChip(ROLES[r].side)}<br>${esc(ROLES[r].d)}</span></p>`).join(''))}
 ${evs.length?rfold('evs',V?'這局會用到的事件卡':'事件卡',evs.length,()=>evs.map(e=>`<p><b>${esc(e.n)}</b><br>${esc(e.d)}</p>`).join('')):''}
@@ -5637,14 +5660,14 @@ function draw(){
 }
 let back=null;
 function drawSheet(){
-  const s=U.sheet,el=$('#sheet');if(s&&(['accuse','skill'].includes(s.k)&&(!U.G||U.G.V.phase!=='play'||!me())||['log','player','finish','assign'].includes(s.k)&&!U.G||s.a==='force!'&&!(U.G&&U.G.V.pend&&U.G.V.evn===s.e)||s.k==='finish'&&(U.G.V.phase!=='play'||U.G.V.sp)||s.a==='go!'&&(U.G||!U.L||!away(U.L).length)))U.sheet=null;
+  const s=U.sheet,el=$('#sheet');if(s&&(s.k==='accuse'&&(!U.G||U.G.V.phase!=='play'||!me())||['log','player','finish','assign'].includes(s.k)&&!U.G||s.a==='force!'&&!(U.G&&U.G.V.pend&&U.G.V.evn===s.e)||s.k==='finish'&&(U.G.V.phase!=='play'||U.G.V.sp)||s.a==='go!'&&(U.G||!U.L||!away(U.L).length)))U.sheet=null;
   const o=U.sheet,h=o?`<div class="shade" data-a="close"></div><section class="dlg d-${o.k}" role="dialog" aria-modal="true" data-k="${o.k}">${SHEET[o.k]()}</section>`:'';
   const was=!el.hidden&&el.firstChild;if(!was&&h)back=document.activeElement;put('sheet',h);$('#app').inert=!!h;
   if(h&&(!was||el.dataset.o!==o.k)){el.dataset.o=o.k;const f=el.querySelector('h2');if(f)f.focus({preventScroll:true});}
   if(!h&&was){el.dataset.o='';if(back&&back.isConnected)back.focus({preventScroll:true});back=null;}
 }
-function drawPeek(){const P=me();put('peek',U.peek&&P&&U.G?`<div class="pkin">${idFront(P,U.G.V)}</div>`:'');}
-const fitAt={};function fitOrder(){for(const[q,k]of[['.order .cur','o'],['.tabs [aria-pressed=true]','t']]){const n=$(q);if(!n){fitAt[k]='';continue;}const v=n.dataset.s+'|'+(U.G?U.G.V.round:'');if(v===fitAt[k])continue;fitAt[k]=v;const o=n.parentNode;o.scrollTo({left:n.offsetLeft-o.clientWidth/2+n.clientWidth/2,behavior:calm()?'auto':'smooth'});}}
+function drawPeek(){const P=me();if(U.peek&&P&&U.news[U.seat]){delete U.news[U.seat];put('dock',dockHTML());}put('peek',U.peek&&P&&U.G?`<div class="pkin">${idFront(P,U.G.V)}</div>`:'');}
+const fitAt={};function fitOrder(){for(const[q,k]of[['.order .cur','o'],['.tabs [aria-pressed=true]','t']]){const n=$(q);if(!n){if(fitAt[k]&&k==='o'&&$('.order'))$('.order').scrollLeft=0;fitAt[k]='';continue;}const v=n.dataset.s+'|'+(U.G?U.G.V.round:'');if(v===fitAt[k])continue;fitAt[k]=v;const o=n.parentNode;o.scrollTo({left:n.offsetLeft-o.clientWidth/2+n.clientWidth/2,behavior:calm()?'auto':'smooth'});}}
 function open(k,x={}){U.sheet={k,...x};draw();}
 function close(){U.sheet=null;draw();}
 
@@ -5679,21 +5702,21 @@ const HOOK={
     const fresh=G&&(!U.G||U.game!==L.game);U.G=G;
     if(!G){if(U.game!=null){U.sheet=U.sheet&&['rules','cards','menu'].includes(U.sheet.k)?U.sheet:null;}U.game=null;U.seat=null;U.evAt=null;U.flip=U.point=U.table=U.board=false;U.moms=[];if(U.mom)nextMom();U.need='';}
     else{
-      const V=G.V;if(fresh){U.game=L.game;U.evAt=null;U.flip=U.point=U.table=U.board=false;U.dk='';U.need='';U.sol=false;U.later=[];U.due=false;loadMarks();sweepMarks();if(V.phase==='night'&&!V.seenN&&!calm()&&!document.hidden){U.moms=[MOM.start()];if(!U.mom)nextMom();}}
+      const V=G.V;if(fresh){U.game=L.game;U.evAt=null;U.flip=U.point=U.table=U.board=false;U.dk='';U.need='';U.sol=false;U.later=[];U.due=false;U.sk={};U.news={};U.seenNotes={};loadMarks();sweepMarks();if(V.phase==='night'&&!V.seenN&&!calm()&&!document.hidden){U.moms=[MOM.start()];if(!U.mom)nextMom();}}
       const was=LS.get('seat');if(!local()){if(!G.mine.length&&was&&was.c===L.code&&was.g===L.game){U.later.push('房主把你的座位交給別人了，你現在是觀戰。');LS.del('seat');}else if(G.mine.length&&!(was&&was.c===L.code&&was.g===L.game))LS.set('seat',{c:L.code,g:L.game});}
       if(!G.mine.includes(U.seat))U.seat=G.mine.length?G.mine[0]:null;
-      if(local()){const k=needKey(V);if(k!==U.need){U.need=k;const w=needSeats(V,G.by);if(w.length&&!w.includes(U.seat)){U.seat=w[0];U.flip=false;U.point=false;if(U.sheet&&['accuse','skill','player'].includes(U.sheet.k))U.sheet=null;}}}
-      else{const k=needKey(V),i=nowInfo();if(k!==U.need){U.need=k;U.due=!fresh&&!!i.mine;}}
-      if(!fresh&&U.evAt!=null)for(const e of V.ev)if(e.n>U.evAt){
-        if(e.k==='accuse'&&!e.ok&&[e.s,e.to].includes(U.seat))U.later.push('你的身分卡可能有新消息，按住「看身分」');
-        if(e.k==='round'&&e.round===2&&V.cfg.roles.some(x=>['lab','insider','profiler','eraser'].includes(x)))U.later.push('從這一輪起，有技能的人可以用技能了。');}
+      if(!V.duty)U.sk={};
+      if(local()){const k=needKey(V);if(k!==U.need){U.need=k;const w=needSeats(V,G.by);if(w.length&&!w.includes(U.seat)){U.seat=w[0];U.flip=false;U.point=false;if(U.sheet&&['accuse','player'].includes(U.sheet.k))U.sheet=null;}}}
+      else{const i=nowInfo(),k=turnKey(V,i);if(k!==U.need){U.need=k;U.due=!fresh&&!!k;}}
+      /* 身分卡真的多了一行才通知（化驗、側寫、檢察官、自首狂…）。專家的「完美犯案」在解答那一欄自己會說 */
+      for(const i of G.mine){const n=G.by[i]?G.by[i].notes.length:0,o=U.seenNotes[i];U.seenNotes[i]=n;if(o==null||n<=o||i===V.fs)continue;U.news[i]=true;U.later.push(local()?`${nm(i)} 的身分卡有新消息，切到他再按住「看身分」`:'你的身分卡有新消息，按住「看身分」');}
       feed(V);if(!U.mom&&U.later.length)U.later.splice(0).forEach(t=>toast(t,true));if(U.due&&!U.mom){if(U.hush)setTimeout(ring,U.hush);else ring();}
     }
     if(!G&&!U.sent){U.sent=true;const f=LS.get('face'),m=L.people[U.net.cid];if(f!=null&&m&&m.av!==f&&!L.order.some(c=>L.people[c]&&L.people[c].av===f))lob({o:'face',n:f});}
     draw();wake();
   },
   net(){if(U.net&&U.net.kicked){const e=U.err;home();U.err=e;draw();return;}banner();},
-  err(t){if(U.net&&U.net.kicked||!U.L)U.err=t;else{toast(t);if(U.sheet&&U.sheet.wait)U.sheet=null;}if(U.net&&U.net.kicked)LS.del('in');draw();},
+  err(t){U.sk.sent=false;if(U.net&&U.net.kicked||!U.L)U.err=t;else{toast(t);if(U.sheet&&U.sheet.wait)U.sheet=null;}if(U.net&&U.net.kicked)LS.del('in');draw();},
   beat(){banner();},
 };
 function home(){if(U.net)try{U.net.close();}catch(e){}U.net=U.kind=U.L=U.G=U.seat=U.game=null;U.sheet=null;U.moms=[];U.evAt=null;U.mom&&nextMom();U.err='';try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}draw();}
@@ -5750,8 +5773,8 @@ const DO={
   finish(){const P=me();close();if(P&&P.role==='fs')send({t:'finish'});else lob({seat:'host',a:{t:'finish'}});},
   accuse(){open('accuse');},acc1(d){open('accuse',{s:+d.s});},accs(d){const s=+d.s;if(U.sheet.s!==s)Object.assign(U.sheet,{s,w:null,c:null});draw();},accc(d){U.sheet[d.key]=d.id;Snd.play('tap');draw();},sure2(){U.sheet.sure=true;draw();},unsure2(){U.sheet.sure=false;draw();},
   'accuse!'(){const d=U.sheet;close();send({t:'accuse',seat:d.s,w:d.w,c:d.c});},
-  sks(d){U.sheet.s=+d.s;U.sheet.c=null;draw();},skc(d){U.sheet.c=d.id;draw();},sk2(d){const a=U.sheet.a||[],s=+d.s;U.sheet.a=a.includes(s)?a.filter(x=>x!==s):[...a,s].slice(-2);draw();},
-  'sk!'(){const d=U.sheet,r=me().role;send(r==='lab'?{t:'skill',card:d.c}:r==='insider'?{t:'skill',seat:d.s}:r==='profiler'?{t:'skill',seats:d.a}:{t:'skill'});if(r==='lab'||r==='profiler')open('skill',{wait:me().notes.length+1});else close();},
+  skopen(){sk().open=true;draw();},sks(d){sk().s=+d.s;sk().c=null;draw();},skc(d){sk().c=d.id;draw();},sk2(d){const a=sk().a||[],s=+d.s;sk().a=a.includes(s)?a.filter(x=>x!==s):[...a,s].slice(-2);draw();},
+  'sk!'(){const d=sk(),r=me().role,a=r==='lab'?{t:'skill',card:d.c}:r==='profiler'?{t:'skill',seats:d.a}:r==='eraser'?{t:'skill'}:{t:'skill',seat:d.s};if(local())U.sk={};else U.sk={seat:U.seat,sent:true};send(a);draw();},
   as1(d){U.sheet.s=+d.s;draw();},as2(d){const s=U.sheet.s;close();lob({o:'assign',seat:s,cid:d.cid});},
   btab(d){U.browse.tab=d.v;draw();const b=$('#sheet .bd');if(b)b.scrollTop=0;},bpack(d){U.browse.pack=d.v;draw();},
 };
